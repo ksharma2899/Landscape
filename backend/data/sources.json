@@ -1,0 +1,184 @@
+{
+  "csr_stub": {
+    "name": "Stub data — CSR platform integration pending",
+    "publisher": "Placeholder (not a real data provider)",
+    "year": "N/A",
+    "type": "administrative",
+    "url": "about:blank"
+  },
+  "nfhs5": {
+    "name": "National Family Health Survey-5 (NFHS-5)",
+    "publisher": "Ministry of Health and Family Welfare, GoI / IIPS",
+    "year": "2019-21",
+    "type": "survey",
+    "url": "https://www.data.gov.in/catalog/national-family-health-survey-5-nfhs-5-india-districts-factsheet-data-provisional"
+  },
+  "hmis": {
+    "name": "Health Management Information System (HMIS)",
+    "publisher": "Ministry of Health and Family Welfare, GoI",
+    "year": "Monthly/annual administrative data",
+    "type": "administrative",
+    "url": "https://hmis.mohfw.gov.in/"
+  },
+  "srs": {
+    "name": "Sample Registration System (SRS)",
+    "publisher": "Office of the Registrar General of India",
+    "year": "Official mortality estimates",
+    "type": "survey",
+    "url": "https://censusindia.gov.in/census.website/en/data/srsstat"
+  },
+  "crs": {
+    "name": "Civil Registration System (CRS)",
+    "publisher": "Office of the Registrar General of India",
+    "year": "Continuous administrative system",
+    "type": "administrative",
+    "url": "https://crsorgi.gov.in/"
+  },
+  "udise": {
+    "name": "UDISE+",
+    "publisher": "Department of School Education and Literacy, GoI",
+    "year": "2023-24",
+    "type": "administrative",
+    "url": "https://udiseplus.gov.in/"
+  },
+  "aser": {
+    "name": "ASER 2024",
+    "publisher": "ASER Centre / Pratham",
+    "year": "2024",
+    "type": "assessment",
+    "url": "https://asercentre.org/aser-2024/"
+  },
+  "parakh": {
+    "name": "PARAKH Rashtriya Sarvekshan 2024",
+    "publisher": "NCERT / PARAKH",
+    "year": "2024",
+    "type": "assessment",
+    "url": "https://parakh.ncert.gov.in/prs-reports-2024"
+  },
+  "nas": {
+    "name": "NAS archive",
+    "publisher": "NCERT",
+    "year": "Assessment archive",
+    "type": "assessment",
+    "url": "https://ncert.nic.in/NAS.php?ln=en"
+  },
+  "aishe": {
+    "name": "All India Survey on Higher Education (AISHE)",
+    "publisher": "Department of Higher Education, GoI",
+    "year": "Annual institutional survey",
+    "type": "survey",
+    "url": "https://aishe.gov.in/"
+  },
+  "plfs": {
+    "name": "Periodic Labour Force Survey (PLFS)",
+    "publisher": "Ministry of Statistics and Programme Implementation (MoSPI)",
+    "year": "2023-24",
+    "type": "survey",
+    "url": "https://esankhyiki.mospi.gov.in/catalogue-main/catalogue?product=PLFS"
+  },
+  "niti_mpi": {
+    "name": "NITI National MPI",
+    "publisher": "NITI Aayog",
+    "year": "NFHS-based analytical release",
+    "type": "survey",
+    "url": "https://www.niti.gov.in/node/875"
+  },
+  "census": {
+    "name": "Census Population Finder",
+    "publisher": "Office of the Registrar General of India",
+    "year": "2011 census baseline",
+    "type": "census",
+    "url": "https://censusindia.gov.in/census.website/en/data/population-finder"
+  },
+  "mgnrega": {
+    "name": "MGNREGA MIS",
+    "publisher": "Ministry of Rural Development, GoI",
+    "year": "Current programme MIS",
+    "type": "administrative",
+    "url": "https://mnregaweb4.nrega.gov.in/netnrega/nrega_ataglance/At_a_glance.aspx"
+  },
+  "day_nrlm": {
+    "name": "DAY-NRLM",
+    "publisher": "Ministry of Rural Development, GoI",
+    "year": "Current programme MIS",
+    "type": "administrative",
+    "url": "https://nrlm.gov.in/"
+  },
+  "rbi_dbie": {
+    "name": "RBI DBIE / Basic Statistical Returns (BSR)",
+    "publisher": "Reserve Bank of India",
+    "year": "Banking administrative statistics",
+    "type": "administrative",
+    "url": "https://data.rbi.org.in/"
+  },
+  "agri_census": {
+    "name": "Agriculture Census",
+    "publisher": "Department of Agriculture and Farmers Welfare, GoI",
+    "year": "Periodic census",
+    "type": "census",
+    "url": "https://agcensus.da.gov.in/DatabaseHome.aspx"
+  },
+  "des_agri": {
+    "name": "DES Agriculture",
+    "publisher": "Directorate of Economics and Statistics, GoI",
+    "year": "Annual administrative statistics",
+    "type": "administrative",
+    "url": "https://data.desagri.gov.in/website/apy-query-report-crop-season-web"
+  },
+  "jjm": {
+    "name": "Jal Jeevan Mission",
+    "publisher": "Department of Drinking Water and Sanitation, GoI",
+    "year": "Live programme MIS",
+    "type": "administrative",
+    "url": "https://jaljeevanmission.gov.in/"
+  },
+  "sbmg": {
+    "name": "Swachh Bharat Mission - Gramin (SBM-G)",
+    "publisher": "Department of Drinking Water and Sanitation, GoI",
+    "year": "Programme dashboard",
+    "type": "administrative",
+    "url": "https://sbm.gov.in/SBMGDashboard/DistrictDashboard.aspx"
+  },
+  "pmayg": {
+    "name": "PMAY-G",
+    "publisher": "Ministry of Rural Development, GoI",
+    "year": "Programme dashboard",
+    "type": "administrative",
+    "url": "https://pmayg.nic.in/"
+  },
+  "mission_antyodaya": {
+    "name": "Mission Antyodaya",
+    "publisher": "Ministry of Rural Development, GoI",
+    "year": "Village-level administrative survey",
+    "type": "administrative",
+    "url": "https://missionantyodaya.dord.gov.in/"
+  },
+  "ndap": {
+    "name": "National Data & Analytics Platform (NDAP)",
+    "publisher": "NITI Aayog",
+    "year": "Cross-source aggregator",
+    "type": "aggregator",
+    "url": "https://ndap.niti.gov.in/"
+  },
+  "lgd": {
+    "name": "Local Government Directory",
+    "publisher": "Ministry of Panchayati Raj, GoI",
+    "year": "Geographic reference system",
+    "type": "administrative",
+    "url": "https://lgdirectory.gov.in/"
+  },
+  "state_des": {
+    "name": "State Directorates of Economics and Statistics",
+    "publisher": "State governments (various)",
+    "year": "Annual",
+    "type": "administrative",
+    "url": "https://mospi.gov.in/"
+  },
+  "gdp_factor_model": {
+    "name": "Consultant-built GDP upswing factor model",
+    "publisher": "This platform — figures are consultant-entered/edited, not an external data provider",
+    "year": "Live",
+    "type": "administrative",
+    "url": "about:blank"
+  }
+}

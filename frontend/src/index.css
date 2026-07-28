@@ -1,0 +1,9 @@
+@import './theme/fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#F2F5F7] text-slate-text font-sans;
+}

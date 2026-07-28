@@ -1,0 +1,34 @@
+{
+  "macro": {
+    "gdp2025UsdBn": null,
+    "bau2047UsdBn": null,
+    "viksitBharatTarget2047UsdBn": null,
+    "needsCurationNote": "PLACEHOLDER — needs a human-vetted NITI Aayog India-2047 base-case GDP projection and the Government of India's Viksit Bharat 2047 target figure. Per the build brief (section 8), this is a data-curation task, not something to scrape live — fill in real, sourced numbers in backend/data/gdpReference.json before this section is used externally."
+  },
+  "issueAreas": {
+    "Health and nutrition": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Health and nutrition (e.g. National Health Policy, Poshan Abhiyaan goals) with sources and target years."
+    },
+    "Education and skills": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Education and skills (e.g. NIPUN Bharat, NEP 2020 goals) with sources and target years."
+    },
+    "Gender equity": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Gender equity with sources and target years."
+    },
+    "Economic security and livelihoods": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Economic security and livelihoods (e.g. MGNREGA, skilling missions) with sources and target years."
+    },
+    "Basic services, housing, and connectivity": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Basic services (e.g. Jal Jeevan Mission, PMAY-G, SBM-G goals) with sources and target years."
+    },
+    "Demography and social inclusion": {
+      "governmentTargets": [],
+      "needsCurationNote": "PLACEHOLDER — needs current Government of India targets/commitments for Demography and social inclusion with sources and target years."
+    }
+  }
+}
